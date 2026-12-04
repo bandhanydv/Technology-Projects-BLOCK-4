@@ -3,18 +3,19 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Name A`, `Name B`, `Name C`
+- Group members: `Bandhan yadav`, `Manish Thakur`, `januka susling`
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Name`  
-  - Discussion Lead: `Name` → `Name`  
-  - Scribe & Synthesiser: `Name` → `Name`
+  - Research Lead: `Name` → `Bandhan Yadav`  
+  - Discussion Lead: `Name` → `januka susling`  
+  - Scribe & Synthesiser: `Name` → `Manish Thakur`
 
 ## 1) Case Summary (≤150 words)
-- **Case title:** `CASE-X`
-- **One-sentence summary:**  
+- **Case title:** `CASE-1:AI Hiring System and Indirect Discrimination`
+-  Brighthire Ltd uses AI to help select people for jobs. However the system gives lower scores to some university graduates and older applicants. This happens because the AI learns from the company's previous hiring data. This is unfair because some good candidates may lose the chance to get a job. it can leads to discrimination and reduce equal opportunities. The company should check the AI system and find out why it gives lower scores to some people. it should improve the data used to train the system. Human recruiters should also check applications instead of depending only on AI. The company should regularly check whether the system threats applicants fairly.in conclusion AI can save time during recruitment but it can also make unfair decision. Companies should use AI carefully and give all applicants a fair chance.
+
+- **One-sentence summary:**
+-  brighthire ltd's AI Hiring system may unfairly disadvantage older applicants and graduates from certain univerties so the company should improve the system and ensure all candidates are treated treated fairly.
 - **Key context & facts (bullet points):**
-  - 
-  - 
 
 ## 2) Stakeholders
 List primary and secondary stakeholders and their interests.
